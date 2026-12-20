@@ -95,4 +95,88 @@ header .wrap{flex-direction:column;align-items:flex-start;gap:6px;padding:16px 0
 .star{min-width:44px}.ring button.star{min-height:44px}
 @media(max-width:720px){.hanabi .cast{width:25%;left:-3%;bottom:0}.orbit .cast{right:-2%;top:2%}.hero h1{letter-spacing:0}.orbit .hero h1{letter-spacing:0}.graphbtn button{min-width:46px}}
 @media(max-width:355px){.ring{width:81%}.star{min-width:41px}}
-</style></head><body class="orbit"><a class="skip" href="#main">本文へ移動</a><header><div class="wrap"><a class="identity" href="index.html"><img src="logo.webp" width="45" height="45" alt="">ORBIT CODE</a><nav aria-label="メイン"><a href="index.html">案内</a><a href="marketing.html" aria-current="page">ゲーム紹介</a><a href="support.html">サポート</a><a href="privacy-policy.html">プライバシー</a></nav></div></header><main id="main"><div class="stage"><div class="wrap hero"><div><div class="caps">TRANSMISSION  /  A-07</div><h1>その座標で、<br><span>誰かが応える。</span></h1><p>音信不通の宙域から届いたのは、自分と同じ識別番号を名乗る声。数式で光を操り、通信の謎を追う。</p><div class="actions"><a class="btn" href="#story">遊び方を見る <span aria-hidden="true">↓</span></a><small>iPhone・iPad 向けに開発中</small></div></div><div class="demo" role="group" aria-label="ブラウザで試せるミニ体験"><div class="toy"><div class="graph"><svg viewBox="0 0 408 316" aria-label="原点と信号 A、B を通るように光線の傾きを変える"><defs><pattern id="grid" patternUnits="userSpaceOnUse" width="32" height="32" x="12" y="30"><path d="M32 0H0V32" stroke="#a3b5ff" stroke-opacity=".4" fill="none" stroke-dasharray="4 3"/></pattern></defs><path fill="url(#grid)" d="M0 0H408V316H0Z"/><path d="M204 2V314M12 158H396" stroke="#c7caf4"/><g fill="#e2e9ff" font-family="monospace" font-size="14"><text x="386" y="149">x</text><text x="214" y="18">y</text><text x="137" y="176">−2</text><text x="265" y="176">2</text></g><g id="beam"><path d="M-24 158H432" stroke="#42edfe" stroke-width="14" opacity=".25"/><path d="M-24 158H432" stroke="#78ffff" stroke-width="3"/></g><g fill="#ffda76" font-size="18" font-weight="700"><text x="88" y="34">A</text><text x="300" y="292">B</text><g transform="translate(140 30)"><circle r="17" stroke="#ffcc47" fill="#ffc04533" stroke-width="2"/><path d="M0 -14Q1 -2 13 0Q1 2 0 14Q-2 2 -13 0Q-2 -2 0 -14"/></g><g transform="translate(268 286)"><circle r="17" stroke="#ffcc47" fill="#ffc04533" stroke-width="2"/><path d="M0 -14Q1 -2 13 0Q1 2 0 14Q-2 2 -13 0Q-2 -2 0 -14"/></g></g></svg><div class="graphbtn"><button id="minus" aria-label="傾きを小さくする">−</button><output id="formula">y = 0</output><button id="plus" aria-label="傾きを大きくする">＋</button></div></div><img class="cast" src="hero.webp" alt=""></div><div class="whisper"><span id="statusText" aria-live="polite"></span><button class="reset" type="button" aria-label="最初に戻す" id="reset">↻</button></div><noscript>ミニ体験にはJavaScriptが必要です。遊び方はこの下で読めます。</noscript></div></div></div><div class="wrap band"><div class="info"><b>FOR</b><strong>中1〜3の数学</strong></div><div class="info"><b>DAILY</b><strong>1日20分が目安</strong></div><div class="info"><b>PLAY</b><strong>無料・広告なし</strong></div></div><section id="story" class="story"><div class="wrap"><div class="phones"><figure class="phone"><img loading="lazy" alt="星Aと星B、水平な光線と座標軸" src="first.webp"></figure><figure class="phone"><img loading="lazy" alt="光線の傾きをマイナス2にして通信を復旧したところ" src="result.webp"></figure></div><div><div class="over">IN GAME　/　A-07</div><h2>二つの星。<br>一本の通信路。</h2><p>星Aは（−2, 4）、星Bは（2, −4）。光線の傾きを変えると、式とグラフが同時に動きます。二つの星と原点を結ぶ線を見つけ、信号を送ろう。</p><p>通信が戻ったら、一定の信号を運ぶための速さと時間を探ります。観測点を一つずつつなぐと、反比例の曲線が姿を現します。</p><p class="note">開発中のiPhone版の画面です。ページ上部では操作の一部を試せます。</p></div></div></section><section class="wrap family"><div><div class="over">YOUR PLAY LOG</div><h2>試した軌道が、<br>次の手掛かりに。</h2></div><div><p>「航海日誌」から通信を復旧したときの式と軌道を見返せます。自分で予測した座標がなぜ正しかったのか、もう一度光を動かして確かめられます。</p><p class="note">アカウント登録は不要。記録は端末の中だけに保存します。</p><a href="support.html">遊び方とサポート ↗</a><a href="privacy-policy.html">プライバシー ↗</a></div></section></main><footer><div class="wrap"><div class="footrow"><a class="identity" href="index.html"><img src="logo.webp" width="45" height="45" alt="">ORBIT CODE</a><div class="links"><a href="index.html">案内</a><a href="marketing.html" aria-current="page">ゲーム紹介</a><a href="support.html">サポート</a><a href="privacy-policy.html">プライバシー</a></div></div><p class="minor">iPhone・iPad 対応予定　/　初版は無料・広告なし　/　App Store 公開準備中</p></div></footer><script>(()=>{const [reset,ring,counter,statusText,beam,formula,minus,plus]=["reset","ring","counter","statusText","beam","formula","minus","plus"].map(id=>document.getElementById(id));let a=0;function draw(){beam.setAttribute('transform','rotate('+(-Math.atan(a)*180/Math.PI)+' 204 158)');formula.textContent=a===0?'y = 0':('y = '+(a<0?'−':'')+(Math.abs(a)===1?'':Math.abs(a))+'x');statusText.textContent=a===-2?'信号復旧。こちらも A-07':'＋と−で光を A と B に合わせよう'}minus.onclick=()=>{a=Math.max(-4,a-.5);draw()};plus.onclick=()=>{a=Math.min(4,a+.5);draw()};reset.onclick=()=>{a=0;draw()};draw()})()</script></body></html>
+/* Marketing pages only. Keep the playable opening above the first scene. */
+body.hanabi{--art:81%;--bg:#191535;--wash:#ffedcc;--stage:#321e50}
+body.orbit{--art:72%;--bg:#061519;--light:#8afae2;--paper:#091a20;--wash:#102d32;--ink:#f0fffc;--accent:#77eace;--line:#8dfce42c;--stage:#041014}
+body.shima{--art:20%;--bg:#c6f3f6;--stage:#005664}
+.premiere .hero{padding:34px 0 58px;min-height:580px;grid-template-columns:1.08fr 1fr}
+.premiere .lead{z-index:1}
+.premiere h1{font-size:clamp(36px,4.33vw,66px);letter-spacing:-.03em;line-height:1.35}
+.premiere .trytitle{text-align:center;font-size:13px;letter-spacing:.13em;font-weight:800;color:white;background:#0a1824bd;width:fit-content;padding:4px 18px;margin:0 auto;border-radius:40px}
+.shima .trytitle{background:#004b4ce8}
+.orbit .trytitle{border-radius:0;letter-spacing:.18em;color:var(--light);border-bottom:1px solid}
+.premiere .try{position:relative;z-index:2}
+.premiere .caps{font-weight:800;line-height:1.5;letter-spacing:.09em;font-size:15px}
+.premiere .demo{max-width:448px}
+.premiere .btn{box-shadow:0 4px 0 #090e1b47}
+.orbit .btn{color:var(--bg)}
+.feature{padding-block:clamp(56px,7vw,110px)}
+.feature .over,.passage .over{color:var(--accent)}
+.feature h2,.after h2{line-height:1.4;font-size:clamp(27px,3vw,46px);margin:16px 0}
+.feature>p,.passage p{font-size:clamp(16px,1.32vw,19px);line-height:2;max-width:40em}
+.frames{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4.3%;margin-top:52px}
+.still{padding:clamp(12px,2.1vw,38px) 0 0;overflow:hidden;border-radius:var(--rad) var(--rad) 0 0;background:var(--wash)}
+.hanabi .still{background:linear-gradient(180deg,#311d4b,#e17953)}
+.shima .still{background:linear-gradient(180deg,#93e2ec,#eff0c9)}
+.orbit .still{background:linear-gradient(180deg,#183336aa,#457d7233),repeating-linear-gradient(0deg,#79f9ce20 0px 1px,transparent 1px 14px)}
+.capture{height:auto;max-width:100%;width:min(77%,265px);margin:auto;box-shadow:0 12px 32px #040c2761;border:3px solid #151a26;border-radius:calc(var(--rad)*.77)}
+.still .capture{border-bottom:0;border-bottom-left-radius:0;border-bottom-right-radius:0}
+.frames h3{display:flex;align-items:baseline;gap:.55em;font-size:clamp(18px,1.65vw,24px);line-height:1.48;margin:24px 0 10px}
+.frames h3 span{font:750 .67em/1 Menlo,monospace;color:var(--accent)}
+.frames p{line-height:1.85;font-size:15.5px}
+.after{background:var(--stage);color:#fff;position:relative;isolation:isolate}
+.after:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,transparent,var(--stage) 55%),url(game8-world.webp) left var(--art)/60% auto no-repeat}
+.passage{display:grid;grid-template-columns:.9fr 1.1fr;gap:8%;align-items:center;padding-block:60px}
+.passage .capture{width:min(73%,244px);border-color:#fffbde9c}
+.passage .over,.passage .rhythm{color:var(--light)}
+.shima .passage .over,.shima .passage .rhythm{color:#ffeb9c}
+.passage .rhythm{border-top:1px solid #ffffff42;margin:25px 0 10px;padding-top:20px;font-weight:800;letter-spacing:.03em}
+.orbit .family .note{color:#cae3df}
+@media(max-width:960px){
+ .premiere h1{font-size:4.5vw}.premiere .hero{min-height:0}
+ .premiere .actions{gap:14px}.premiere .hero p{font-size:15px}
+ .frames{gap:3%}.frames p{font-size:14.5px}
+}
+@media(max-width:760px){
+ .premiere .hero{grid-template-columns:1fr;padding:26px 0 36px;gap:24px}
+ .premiere .hero h1,.orbit .premiere .hero h1{font-size:clamp(28px,8.15vw,46px);margin:10px 0 12px;letter-spacing:-.025em}
+ .premiere .hero p{line-height:1.75;font-size:15px}
+ .premiere .actions{margin-top:17px;gap:13px}
+ .premiere .hero .actions small{width:auto;font-size:12px}
+ .premiere .hero .btn{min-height:42px;padding:9px 14px;font-size:13px;gap:8px}
+ .premiere .caps{font-size:12px}
+ .premiere .demo{max-width:368px}
+ .premiere .trytitle{font-size:12px}
+ .frames{grid-template-columns:1fr;gap:38px;margin-top:32px}
+ .frames figure{display:grid;grid-template-columns:45% 1fr;align-items:center;gap:6%}
+ .frames figure:nth-child(even){grid-template-columns:1fr 45%}
+ .frames figure:nth-child(even) .still{order:2}
+ .frames .still{border-radius:0;padding:0;background:none}
+ .frames .capture{border-radius:calc(var(--rad)*.48);width:100%;max-width:217px;box-shadow:none;border:1px solid var(--line)}
+ .frames h3{display:block;font-size:18px;margin-top:0}
+ .frames h3 span{display:block;margin-bottom:.8em}
+ .passage{grid-template-columns:1fr;gap:32px;padding-block:44px}
+ .passage p{font-size:15px}
+ .passage .capture{width:min(70%,216px)}
+ .after:before{background:linear-gradient(transparent,var(--stage) 53%),url(game8-world.webp) center 35%/cover}
+}
+@media(max-width:360px){.frames figure,.frames figure:nth-child(even){gap:4%}.frames h3{font-size:16px}.frames p{font-size:13.5px}.premiere .hero .actions small{font-size:11px}.premiere .hero .btn{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.premiere *{animation:none!important}}
+
+.premiere:before{inset:0 0 0 26%;background:linear-gradient(90deg,var(--bg) 0%,transparent 58%),linear-gradient(var(--bg),transparent 55%),url(game8-world.webp) center var(--art)/cover}
+.shima .premiere:after{background:linear-gradient(90deg,var(--bg) 30%,#c6f3f6d4 42%,transparent 62%)}
+.hanabi .ring{background:radial-gradient(circle,#150f33bc 12%,transparent 67%)}
+.orbit .graph{background:#04191ae0}
+.orbit .premiere:after{background:linear-gradient(90deg,var(--bg) 21%,transparent 64%)}
+.orbit footer{background:#041010;color:#e5fcff}
+.orbit .family p.note{color:#cae3df}
+@media(max-width:760px){
+ .premiere:before,.shima .premiere:before{inset:0;background:linear-gradient(var(--bg) 37%,transparent 67%),url(game8-world.webp) center 86%/100% auto no-repeat}
+ .shima .premiere:before{background:linear-gradient(var(--bg) 42%,transparent 65%),url(game8-world.webp) center 13%/100% auto no-repeat}
+ .premiere:after,.shima .premiere:after,.orbit .premiere:after{display:none}
+ .orbit .premiere .lead{padding-bottom:4px}
+}
+</style></head><body class="orbit"><a class="skip" href="#main">本文へ移動</a><header><div class="wrap"><a class="identity" href="index.html"><img src="logo.webp" width="45" height="45" alt="">ORBIT CODE</a><nav aria-label="メイン"><a href="index.html">案内</a><a href="marketing.html" aria-current="page">ゲーム紹介</a><a href="support.html">サポート</a><a href="privacy-policy.html">プライバシー</a></nav></div></header><main id="main"><section class="stage premiere" data-edition="studio8"><div class="wrap hero"><div class="lead"><div class="caps">中1〜3の数学　/　1日20分</div><h1>応答したのは、<br><span>もう一人の私。</span></h1><p>識別番号は、どちらも A-07。光線の傾きを変え、星 A と B を通る式を探せ。通信がつながれば、次の手がかりが届く。</p><div class="actions"><a class="btn" href="#story">受信ログを追う <span aria-hidden="true">↓</span></a><small>全18章・43場面</small></div></div><div class="try"><div class="trytitle">この場でひと遊び</div><div class="demo" role="group" aria-label="ブラウザで試せるミニ体験"><div class="toy"><div class="graph"><svg viewBox="0 0 408 316" aria-label="原点と信号 A、B を通るように光線の傾きを変える"><defs><pattern id="grid" patternUnits="userSpaceOnUse" width="32" height="32" x="12" y="30"><path d="M32 0H0V32" stroke="#a3b5ff" stroke-opacity=".4" fill="none" stroke-dasharray="4 3"/></pattern></defs><path fill="url(#grid)" d="M0 0H408V316H0Z"/><path d="M204 2V314M12 158H396" stroke="#c7caf4"/><g fill="#e2e9ff" font-family="monospace" font-size="14"><text x="386" y="149">x</text><text x="214" y="18">y</text><text x="137" y="176">−2</text><text x="265" y="176">2</text></g><g id="beam"><path d="M-24 158H432" stroke="#42edfe" stroke-width="14" opacity=".25"/><path d="M-24 158H432" stroke="#78ffff" stroke-width="3"/></g><g fill="#ffda76" font-size="18" font-weight="700"><text x="88" y="34">A</text><text x="300" y="292">B</text><g transform="translate(140 30)"><circle r="17" stroke="#ffcc47" fill="#ffc04533" stroke-width="2"/><path d="M0 -14Q1 -2 13 0Q1 2 0 14Q-2 2 -13 0Q-2 -2 0 -14"/></g><g transform="translate(268 286)"><circle r="17" stroke="#ffcc47" fill="#ffc04533" stroke-width="2"/><path d="M0 -14Q1 -2 13 0Q1 2 0 14Q-2 2 -13 0Q-2 -2 0 -14"/></g></g></svg><div class="graphbtn"><button id="minus" aria-label="傾きを小さくする">−</button><output id="formula">y = 0</output><button id="plus" aria-label="傾きを大きくする">＋</button></div></div><img class="cast" src="hero.webp" alt=""></div><div class="whisper"><span id="statusText" aria-live="polite"></span><button class="reset" type="button" aria-label="最初に戻す" id="reset">↻</button></div><noscript>ミニ体験にはJavaScriptが必要です。遊び方はこの下で読めます。</noscript></div></div></div></section>
+ <section class="feature wrap" id="story"><div class="over">ORBIT CODE　/　iPhone プレイ画面</div><h2>式が変わる。軌道が動く。</h2><p>星の座標は手がかりだ。2点を貫く直線を見つけ、遠く離れた相手の声を拾う。</p><div class="frames"><figure><div class="still"><img class="capture" width="792" height="1721" loading="lazy" src="game8-craft.webp" alt="2点の間を読むのゲーム画面"></div><figcaption><h3><span>01</span>2点の間を読む</h3><p>右に4、下に2。この光線の傾きは？ 式の値を変えながら、星までのずれを確かめる。</p></figcaption></figure><figure><div class="still"><img class="capture" width="792" height="1721" loading="lazy" src="game8-dispatch.webp" alt="信号を絞り込むのゲーム画面"></div><figcaption><h3><span>02</span>信号を絞り込む</h3><p>二次方程式を解き、大きい方の解を送れ。異なる数値を示す信号のうち、応答すべきものはひとつ。</p></figcaption></figure><figure><div class="still"><img class="capture" width="792" height="1721" loading="lazy" src="game8-chapter.webp" alt="返信先を決めるのゲーム画面"></div><figcaption><h3><span>03</span>返信先を決める</h3><p>窓に映った星座は、届いた図と左右が逆だ。負の座標へ進むか、正の座標へ進むか。航海日誌に残す記録を選べ。</p></figcaption></figure></div></section>
+ <section class="after"><div class="wrap passage"><div class="ending"><img class="capture" width="792" height="1721" loading="lazy" src="game8-studio.webp" alt="最後の通信、その先へ。のゲーム画面"></div><div><div class="over">全18章のそのあとも</div><h2>最後の通信、その先へ。</h2><p>物語のあとも、観測を続けられる。微弱信号をたどり、救難チャンネルを開き、未踏星系の測量へ。前に試した軌道は航海日誌に残る。</p><div class="rhythm">日次・週次・月次の観測</div><p>遊んだ場面に戻って、別の数や条件で再挑戦。ヒントを使った場面は記録から選べます。</p></div></div></section>
+ <section class="wrap family"><div><div class="over">保護者の方へ</div><h2>試した軌道が、<br>次の手掛かりに。</h2></div><div><p>「航海日誌」から通信を復旧したときの式と軌道を見返せます。自分で予測した座標がなぜ正しかったのか、もう一度光を動かして確かめられます。</p><p>1日20分を目安に、区切りの画面で今日はおしまい。保護者の方は同じ端末から目標を選び、今週遊んだ場面とヒントなしでできた数を確認できます。</p><p class="note">全章無料。広告・アプリ内購入・会員登録はありません。記録はこの端末にだけ保存されます。</p><a href="support.html">遊び方とサポート ↗</a><a href="privacy-policy.html">プライバシー ↗</a></div></section></main><footer><div class="wrap"><div class="footrow"><a class="identity" href="index.html"><img src="logo.webp" width="45" height="45" alt="">ORBIT CODE</a><div class="links"><a href="index.html">案内</a><a href="marketing.html" aria-current="page">ゲーム紹介</a><a href="support.html">サポート</a><a href="privacy-policy.html">プライバシー</a></div></div><p class="minor">iPhone・iPad 対応予定　/　初版は無料・広告なし　/　App Store 公開準備中</p></div></footer><script>(()=>{const [reset,ring,counter,statusText,beam,formula,minus,plus]=["reset","ring","counter","statusText","beam","formula","minus","plus"].map(id=>document.getElementById(id));let a=0;function draw(){beam.setAttribute('transform','rotate('+(-Math.atan(a)*180/Math.PI)+' 204 158)');formula.textContent=a===0?'y = 0':('y = '+(a<0?'−':'')+(Math.abs(a)===1?'':Math.abs(a))+'x');statusText.textContent=a===-2?'信号復旧。こちらも A-07':'＋と−で光を A と B に合わせよう'}minus.onclick=()=>{a=Math.max(-4,a-.5);draw()};plus.onclick=()=>{a=Math.min(4,a+.5);draw()};reset.onclick=()=>{a=0;draw()};draw()})()</script></body></html>
