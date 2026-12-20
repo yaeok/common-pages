@@ -1,12 +1,12 @@
 <!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>3作品の体験・購入判断シート ｜ 数学航路</title><meta name="robots" content="noindex"><meta name="theme-color" content="#061b26">
+<title>3作品の体験・利用意向シート ｜ 数学航路</title><meta name="robots" content="noindex"><meta name="theme-color" content="#061b26">
 <link rel="icon" href="mark.svg"><link rel="stylesheet" href="sea.css"><link rel="stylesheet" href="trial.css">
 <script src="play.js" defer></script><script src="trial.js" defer></script></head>
 <body>
 <header class="page bar"><a href="./"><img src="signature.svg" alt="数学航路" width="168" height="44"></a><nav><a href="#sheet">記録用紙</a></nav></header>
 <main class="page">
 <div class="intro"><div class="eyebrow">PLAY TEST　 /　 約3分・1作品ずつ</div><h1>はじめの一問、どうだった？</h1>
-<p>中高生と保護者のための体験ページです。1作品を選び、まずは説明を受けずに試してください。途中でやめても回答できます。保護者は本人の回答を見ずに、別の用紙でお答えください。</p>
+<p>3作品とも全章無料です。中高生と保護者の方は、ここで最初の一問を試せます。1作品を選び、まずは説明を受けずに試してください。途中でやめても回答できます。保護者は本人の回答を見ずに、別の用紙でお答えください。</p>
 <p class="mini">名前・学校名・連絡先は書かないでください。回答はこの画面の中だけにあり、自動送信もブラウザへの保存もしません。必要なら画面を閉じる前に手元に保存してください。</p>
 <div class="actions"><a href="#play" class="gold">体験を始める ↓</a><button type="button" id="blank">白紙の回答用紙を印刷</button></div></div>
 <div id="play"><div id="player"></div></div>
@@ -14,17 +14,17 @@
 <h2>体験の記録</h2>
 <p id="summary"></p>
 <form id="survey" autocomplete="off">
-<fieldset id="before"><legend>1　価格を見る前に</legend>
+<fieldset id="before"><legend>1　最初の一問を遊んでみて</legend>
 <label>回答する人<select required name="立場"><option value="">選択してください</option><option>中学生</option><option>高校生</option><option>保護者</option><option>その他・答えたくない</option></select></label>
-<label>この作品の価格をすでに知っていますか？<select name="価格の事前知識" required><option value="">選択してください</option><option>知らない</option><option>知っていた</option><option>覚えていない</option></select></label>
+<label>この作品を遊んだことはありますか？<select name="体験歴" required><option value="">選択してください</option><option>初めて</option><option>以前も遊んだ</option><option>覚えていない</option></select></label>
 <label>最初に何をすればよいかわかりましたか？<select required name="初回操作"><option value="">選択してください</option><option>すぐにわかった</option><option>試すうちにわかった</option><option>ヒントでわかった</option><option>わからなかった</option></select></label>
 <label>覚えている場面や、迷ったところは？<textarea maxlength="350" name="最初の印象" rows="2"></textarea></label>
 <label>明日も遊びたいですか？<select required name="継続意向"><option value="">選択してください</option><option>遊びたい</option><option>迷っている</option><option>遊びたくない</option><option>まだ判断できない</option></select></label>
 <p id="features"></p>
-<label>本編を買い切るとしたら、いくらまでなら選びますか？<select required name="希望上限"><option value="">選択してください</option><option>無料でも選ばない</option><option>無料なら選ぶ</option><option>100円まで</option><option>300円まで</option><option>500円まで</option><option>800円まで</option><option>1,000円以上でも検討</option><option>まだ決められない</option></select></label>
-<label>その金額を選んだ理由は？<textarea name="上限の理由" maxlength="350" rows="2"></textarea></label></fieldset>
-<button id="open" class="gold" type="button">設定価格を見る ↓</button>
-<fieldset id="after" hidden><legend>2　価格を見てから</legend>
+<label>本編でいちばん試したいのは？<select required name="興味"><option value="">選択してください</option><option>物語の続き</option><option>別の数学の問題</option><option>創作や日替わりの遊び</option><option>学習マップや復習</option><option>特にない</option><option>まだわからない</option></select></label>
+<label>その理由は？<textarea name="興味の理由" maxlength="350" rows="2"></textarea></label></fieldset>
+<button id="open" class="gold" type="button">無料の本編について答える ↓</button>
+<fieldset id="after" hidden><legend>2　本編の利用について</legend>
 <h3 tabindex="-1" id="price"></h3>
 <label id="choice"></label>
 <label>何が決め手、または見送りの理由になりましたか？<textarea required name="判断理由" maxlength="350" rows="3"></textarea></label>
@@ -32,8 +32,8 @@
 <div class="actions"><button type="submit">回答をテキスト保存</button><button id="copy" type="button">回答をコピー</button><button type="button" id="printed">印刷・PDF</button></div>
 <p id="notice" role="status"></p></fieldset>
 </form>
-<p class="mini">購入手続きや回答送信はありません。共有する場合は、個人がわかる内容が含まれていないか確認してから、ご自身で記録を渡してください。</p>
+<p class="mini">回答が自動送信されることはありません。共有する場合は、個人がわかる内容が含まれていないか確認してから、ご自身で記録を渡してください。</p>
 <button class="under" id="clear" type="button">この作品の回答を消してやり直す</button>
 </section>
-<section class="printonly"><h2>数学航路　体験・購入判断シート</h2><pre id="paper"></pre></section>
+<section class="printonly"><h2>数学航路　体験・利用意向シート</h2><pre id="paper"></pre></section>
 </main><footer class="page"><a href="./">← シリーズ公式サイト</a><small>© YAEOK</small></footer></body></html>
