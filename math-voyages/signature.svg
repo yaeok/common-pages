@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 100">
+<title>数学航路 ｜ MATH VOYAGES</title>
+<g fill="none">
+<path d="M8 63Q27 17 56 31T90 62" stroke="#f9ebcb" stroke-width="4" stroke-linecap="round"/>
+<path d="M5 73Q22 60 39 73T73 73Q83 65 95 69" stroke="#7edbce" stroke-width="5" stroke-linecap="round"/>
+<path d="M22 59 83 13 62 67 48 52Z" fill="#ffc670"/>
+<path d="M48 52 83 13 55 56 44 65Z" fill="#e35a37"/>
+<path d="M28 5 Q29 17 41 18 Q29 19 28 31 Q27 19 15 18 Q27 17 28 5" fill="#fff3d9"/>
+
+</g>
+<text x="116" y="61" font-family="'Hiragino Mincho ProN','Yu Mincho',serif" fill="#fff5de" font-weight="700" font-size="53" letter-spacing="8">数学航路</text>
+<text x="120" y="86" font-family="Futura,'Avenir Next',sans-serif" font-weight="600" fill="#7edbce" font-size="14" letter-spacing="9">MATH VOYAGES</text>
+</svg>
