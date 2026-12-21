@@ -34,3 +34,15 @@
 - サポート: `osakana-zukan/support.html`
 - 改善要望・バグ報告: `osakana-zukan/feedback.html`
 
+
+## ひなたのいちにち くらしの算数
+
+- [紹介とピザの取り分け体験](https://yaeok.github.io/common-pages/hinata-ichinichi/)
+- [サポート](hinata-ichinichi/support.html)
+- [プライバシーポリシー](hinata-ichinichi/privacy-policy.html)
+
+## 日々の分岐 中学・高校数学
+
+- [紹介と水槽のグラフ体験](https://yaeok.github.io/common-pages/hibi-bunki/)
+- [サポート](hibi-bunki/support.html)
+- [プライバシーポリシー](hibi-bunki/privacy-policy.html)

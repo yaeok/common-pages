@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>日々の分岐 中学・高校数学</title>
+<meta name="description" content="水を止める時刻やレジ待ちの時間を、グラフと式で読み解く。中学数学と高校数学Ⅰ・Ⅱ・Ⅲ・A・B・Cを暮らしの147場面から考える学習ゲーム。">
+<link rel="canonical" href="https://yaeok.github.io/common-pages/hibi-bunki/">
+<meta property="og:title" content="日々の分岐 中学・高校数学"><meta property="og:description" content="水を止める時刻やレジ待ちの時間を、グラフと式で読み解く。中学数学と高校数学Ⅰ・Ⅱ・Ⅲ・A・B・Cを暮らしの147場面から考える学習ゲーム。">
+<meta property="og:type" content="website"><meta property="og:url" content="https://yaeok.github.io/common-pages/hibi-bunki/">
+<meta property="og:image" content="https://yaeok.github.io/common-pages/hibi-bunki/social.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png" type="image/png"><link rel="stylesheet" href="style.css">
+<script defer src="practice.js"></script>
+</head><body class="night">
+<a href="#main" class="skip">本文へ</a>
+<header><div class="wrap"><a href="./" class="brand"><img src="icon.png" width="46" height="46" alt="">日々の分岐</a>
+<nav aria-label="メイン"><a class="trial" href="./#try">体験する</a><a href="./#inside" class="inside">遊び方</a><a href="support.html">サポート</a></nav></div></header>
+<main id="main">
+<section class="lead"><div class="land"><img src="cover.jpg" alt="" fetchpriority="high"></div>
+<div class="wrap copy"><p class="eyebrow">中学・高校・大人の学び直し</p>
+<h1>水を止めるのは、<br><em>何分後？</em></h1>
+<p class="deck">水槽の水量、レジの待ち時間、通学路の選び方。暮らしの147場面で、中学・高校の数学を使ってみませんか。</p>
+<a href="#try" class="cta">水槽のグラフを動かす</a>
+<p class="meta">iPhone・iPad　／　無料・広告なし</p></div></section>
+<section id="try" class="game"><div class="wrap">
+<div class="intro"><p class="eyebrow">体験問題　中2 ・ 一次関数</p>
+<h2>水槽に3 L。<br>13 Lで止めよう。</h2>
+<p>1分間に2 Lずつ水を足します。つまみを動かして、点が13 Lの線に重なる時刻を探してください。</p></div>
+<div class="experiment"><svg viewBox="0 0 370 243" class="chart" role="img" aria-label="経過時間と水量の関係。0分で3リットルから1分に2リットルずつ増えます。"><text x="12" y="18">L</text>
+ <path d="M41 209h306" stroke="#456073"/><text x="30" y="214" text-anchor="end">0</text><path d="M41 169h306" stroke="#456073"/><text x="30" y="174" text-anchor="end">5</text><path d="M41 129h306" stroke="#456073"/><text x="30" y="134" text-anchor="end">10</text><path d="M41 89h306" stroke="#456073"/><text x="30" y="94" text-anchor="end">15</text><path d="M41 49h306" stroke="#456073"/><text x="30" y="54" text-anchor="end">20</text>
+ <text x="41" y="232" text-anchor="middle">0</text><text x="75" y="232" text-anchor="middle">1</text><text x="109" y="232" text-anchor="middle">2</text><text x="143" y="232" text-anchor="middle">3</text><text x="177" y="232" text-anchor="middle">4</text><text x="211" y="232" text-anchor="middle">5</text><text x="245" y="232" text-anchor="middle">6</text><text x="279" y="232" text-anchor="middle">7</text><text x="313" y="232" text-anchor="middle">8</text><text x="347" y="232" text-anchor="middle">9</text>
+ <text x="354" y="231">分</text><path d="M41 32V209H347" stroke="#a6b9c7" fill="none"/><path d="M41 185L347 41" stroke="#93ecd4" stroke-width="4"/>
+ <path d="M41 105H347" stroke="#ffcb8f" stroke-width="2" stroke-dasharray="5 5"/><text x="27" y="110" text-anchor="end" style="fill:#ffcb8f">13</text>
+ <path id="cursor" d="M41 209V185" stroke="#fff" stroke-width="1.4" fill="none" stroke-dasharray="3 4"/>
+ <circle id="dot" cx="41" cy="185" r="8" fill="#ffbe76" stroke="#092335" stroke-width="3"/></svg>
+ <label for="minutes" class="counter" id="total">0 分後　／　水量 3 L</label><input aria-label="水を止める時刻" id="minutes" type="range" min="0" max="9" step="1" value="0"><div class="controls"><button type="button" class="reset" id="again">最初に戻す</button><button type="button" class="checknow" id="verify">水を止める</button></div>
+<p class="response" role="status" id="response"></p><noscript>体験問題はJavaScriptを有効にしてお試しください。</noscript></div></div></section>
+<section id="inside" class="wrap"><div class="section-title"><div><p class="eyebrow">アプリの中へ</p>
+<h2>いつもの景色を、式で読む。</h2></div>
+<p>毎日の3場面で、条件を変えて結果を予想。答えを確かめたら、式の意味と、同じ考え方を使える別の場面が読めます。</p></div>
+<div class="screens"><figure><img src="scene-0.jpg" loading="lazy" width="390" height="844" alt="朝の気温を予測する アプリの問題画面"><figcaption><span class="prelude">中1　正負の数</span><h3>朝の気温を予測する</h3><p>気温が下がると、数直線のどちらへ動く？　夜から朝までの変化を追います。</p></figcaption></figure><figure><img src="scene-1.jpg" loading="lazy" width="390" height="844" alt="待ち時間を見積もる アプリの問題画面"><figcaption><span class="prelude">中1　データの活用</span><h3>待ち時間を見積もる</h3><p>レジに並んだ20回のうち、4分未満で済んだ割合をヒストグラムから読みます。</p></figcaption></figure><figure><img src="scene-2.jpg" loading="lazy" width="390" height="844" alt="小数の終わりを探す アプリの問題画面"><figcaption><span class="prelude">数学Ⅰ　数と式</span><h3>小数の終わりを探す</h3><p>1 Lを何人で分けると、1人分を有限小数で表せるか。割り切れる条件を探ります。</p></figcaption></figure></div></section>
+<section class="where"><div class="wrap"><img src="room.jpg" alt="" loading="lazy"><div><p class="eyebrow">学生の方にも、学び直す方にも</p>
+<h2>振り返りたい日に、<br>その日の問いを。</h2>
+<p>3場面を終えた日の問題と解答を記録帳で振り返れます。印をつけた問題は、条件を変えてもう一度。</p>
+<p>左上で中学の各学年と高校の数学Ⅰ・Ⅱ・Ⅲ・A・B・Cを切り替えます。「単元をたどる」から気になる場面を選べます。</p><a href="support.html">使い方とお問い合わせ</a></div></div></section>
+<section class="article faq"><p class="eyebrow">日々の分岐 中学・高校数学</p><h2>よくある質問</h2><details><summary>大人が中学数学から始めてもいいですか？</summary><p>はい。中学1年の気温の変化から試したり、高校の確率だけを選んだりできます。先に別の学年を解く必要はありません。</p></details>
+<details><summary>授業に合わせた復習もできますか？</summary><p>左上で中学の各学年と高校の数学Ⅰ・Ⅱ・Ⅲ・A・B・Cを切り替えます。「単元をたどる」から気になる場面を選べます。</p></details>
+<details><summary>毎日続ける必要はありますか？</summary><p>休んでもそれまでの記録は残ります。毎日の3場面を終えた日は、学年・科目ごとに直近12回分の問題と答えを読み返せます。</p></details>
+<details><summary>同じ場面をもう一度遊ぶとどうなりますか？</summary><p>答えの画面で「別の条件」を押すと、数値や条件を変えて再挑戦できます。何度も遊ぶと以前の問題も出てきます。</p></details>
+<details><summary>料金や広告はありますか？</summary><p>全場面が無料です。アプリ内課金も広告もなく、アカウント登録は不要です。</p></details>
+<p><a href="https://apps.apple.com/jp/app/id6850116891">App Storeで見る</a></p><p class="meta">日本のApp Storeで配信開始後に開けます。</p></section></main>
+<footer><div class="wrap"><div><a href="./">トップ</a><a href="support.html#contact">お問い合わせ</a><a href="privacy-policy.html">プライバシーポリシー</a></div><span>© 2026 yaeok</span></div></footer>
+</body></html>
