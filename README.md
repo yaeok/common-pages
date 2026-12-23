@@ -46,8 +46,3 @@
 - [紹介と水槽のグラフ体験](https://yaeok.github.io/common-pages/hibi-bunki/)
 - [サポート](hibi-bunki/support.html)
 - [プライバシーポリシー](hibi-bunki/privacy-policy.html)
-
-## わたしも番付
-
-- [サポート](https://yaeok.github.io/common-pages/watashimo-banzuke/support.html)
-- [プライバシーポリシー](https://yaeok.github.io/common-pages/watashimo-banzuke/privacy-policy.html)
